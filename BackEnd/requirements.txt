@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+pymongo
+pycryptodome
+python-jose[cryptography]
+python-multipart
+twilio
+phonenumbersflask
+flask-sock
+websockets
